@@ -1,0 +1,8 @@
+aws_region       = "eu-central-1"
+project_name     = "iot-serverless-lab"
+api_key          = "replace-with-a-long-random-secret"
+db_name          = "iotdata"
+db_user          = "iotadmin"
+db_password      = "replace-with-a-strong-password"
+api_rate_limit   = 200
+api_burst_limit  = 300

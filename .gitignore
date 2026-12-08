@@ -1,0 +1,15 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+terraform/terraform.tfvars
+terraform/.terraform/
+terraform/*.tfstate*
+build/
+.env
+.env.*
+!.env.example
+*.zip
+.pytest_cache/
+.ruff_cache/
+

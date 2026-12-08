@@ -1,0 +1,17 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "api_key": "local-development-key",
+  "duration_seconds": 300,
+  "temp_interval_ms": 100,
+  "hum_interval_ms": 80,
+  "lux_interval_ms": 60,
+  "enable_camera": false,
+  "camera_interval_seconds": 20,
+  "sensor_ids": {
+    "temperature": "temp-001",
+    "humidity": "hum-001",
+    "illuminance": "lux-001",
+    "camera": "camera-001"
+  },
+  "location": {"lat": 50.4501, "lon": 30.5234}
+}
